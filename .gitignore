@@ -1,0 +1,7 @@
+*.local.*
+references/navigation.local.md
+.env*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

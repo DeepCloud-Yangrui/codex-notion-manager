@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion 个人知识库管理"
+  short_description: "分类收录笔记和视频总结，检查重复内容并维护个人知识库导航"
+  default_prompt: "使用 $notion-knowledge-manager 检查我的 Notion 收集箱，给出分类和查重建议，先不修改页面。"
